@@ -1,0 +1,9 @@
+.git
+.gitignore
+**/node_modules
+**/tmp
+frontend/dist
+frontend/.vite
+frontend/.env
+backend/.air.toml
+backend/tmp
